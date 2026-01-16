@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+body {
+  font-family: 'Legacy Square ITC W04 UItra', sans-serif; /* all normal text */
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Legacy Square ITC W04 UItra', serif; /* headings */
+}
+
+body {
+  background: #fffafc;
+  color: #333;
+}
+
+/* NAVBAR */
+.brand span {
+  font-family: 'Legacy Square ITC W04 UItra', sans-serif; 
+  font-size: 1.7rem;                
+  font-weight: bold;                
+  color: #915d5d;                      
+}
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand img {
+  width: 40px;
+  border-radius: 50%;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555;
+  padding: 6px 14px;
+  border-radius: 20px;
+  transition: background 0.3s;
+}
+
+.nav-links a:hover {
+  background: #f7c6d0;
+}
+
+/* HERO */
+.hero {
+  height: 80vh;
+  background: url("WPW.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.055);
+  padding: 40px;
+  color: white;
+  text-align: center;
+  border-radius: 20px;
+}
+
+.btn-primary,
+.btn-secondary {
+  margin-top: 15px;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.btn-primary { background: #ebcbcb; }
+.btn-secondary { background: #ddd; }
+
+/* SECTIONS */
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.section.light {
+  background: #fdf1f4;
+}
+
+/* CARDS (Features / Cats / Menu) */
+.card-row {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px 15px 0 0;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.card h3 {
+  margin: 10px 0 6px;
+}
+
+.card-info {
+  font-size: 14px;
+  color: #555;
+  margin: 0 10px 10px;
+}
+
+/* TOGGLE TEXT */
+.hidden { display: none; }
+
+/* CONTACT */
+.contact-list { list-style: none; margin: 20px 0; }
+
+/* FOOTER */
+footer {
+  background: #f7c6d0;
+  padding: 20px;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .nav-links { flex-direction: column; }
+  .hero-content { width: 90%; }
+  .card img { width: 100%; height: auto; }
+}
